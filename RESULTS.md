@@ -16,8 +16,13 @@
       background-color: #f2f2f2;
     }
 
-    .image-cell img {
-      width: 1000px; /* Adjust the width as needed */
+    .matrix-table {
+      border-collapse: collapse;
+    }
+
+    .matrix-table th, .matrix-table td {
+      padding: 4px;
+      text-align: center;
     }
   </style>
 </head>
@@ -49,14 +54,62 @@
       <td>Data Type1</td>
       <td>Replace 01</td>
       <td>Clipping1</td>
-      <td class="image-cell">
-<img src="https://github.com/1laggerman/breastCancer/assets/121728629/ba5bcaf3-000d-43cd-b2d3-6c58bed04391" alt="Report">
-</td>
-      <td class="image-cell">
-        <img src="https://example.com/path_to_image.jpg" alt="Test Confusion Matrix">
+      <td>Avg Report1</td>
+      <td>
+        <table class="matrix-table">
+          <tr>
+            <th></th>
+            <th>Class A</th>
+            <th>Class B</th>
+            <th>Class C</th>
+          </tr>
+          <tr>
+            <th>Class A</th>
+            <td>Value</td>
+            <td>Value</td>
+            <td>Value</td>
+          </tr>
+          <tr>
+            <th>Class B</th>
+            <td>Value</td>
+            <td>Value</td>
+            <td>Value</td>
+          </tr>
+          <tr>
+            <th>Class C</th>
+            <td>Value</td>
+            <td>Value</td>
+            <td>Value</td>
+          </tr>
+        </table>
       </td>
-      <td class="image-cell">
-        <img src="https://example.com/path_to_image.jpg" alt="Train Confusion Matrix">
+      <td>
+        <table class="matrix-table">
+          <tr>
+            <th></th>
+            <th>Class A</th>
+            <th>Class B</th>
+            <th>Class C</th>
+          </tr>
+          <tr>
+            <th>Class A</th>
+            <td>Value</td>
+            <td>Value</td>
+            <td>Value</td>
+          </tr>
+          <tr>
+            <th>Class B</th>
+            <td>Value</td>
+            <td>Value</td>
+            <td>Value</td>
+          </tr>
+          <tr>
+            <th>Class C</th>
+            <td>Value</td>
+            <td>Value</td>
+            <td>Value</td>
+          </tr>
+        </table>
       </td>
     </tr>
     <!-- Add more rows as needed -->
