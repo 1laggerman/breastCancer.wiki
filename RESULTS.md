@@ -46,7 +46,8 @@
       <td>Raw</td>
       <td>
         <pre>
-![צילום מסך 2023-07-04 220642](https://github.com/1laggerman/breastCancer/assets/121728629/aec11edd-b1aa-440a-9fbc-fda7f04841c9)
+![צילום מסך 2023-07-04 220642](https://github.com/1laggerman/breastCancer/assets/121728629/637a4ebb-93ef-4f86-bf1a-7996bd83ee87)
+
         </pre>
       </td>
       <td>[[10 19 10 0]
@@ -58,6 +59,7 @@
       <td>logistic</td>
       <td>0.0001</td>
       <td>balance</td>
+
       <td>1000</td>
       <td>-</td>
       <td>1094</td>
