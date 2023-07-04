@@ -46,14 +46,7 @@
       <td>Raw</td>
       <td>
         <pre>
-              precision    recall  f1-score   support
-           0       0.33      0.26      0.29        39
-           1       0.65      0.69      0.67       127
-           2       0.29      0.31      0.30        48
-           3       0.00      0.00      0.00         5
-    accuracy                           0.52       219
-   macro avg       0.32      0.32      0.32       219
-weighted avg       0.50      0.52      0.51       219
+![צילום מסך 2023-07-04 220642](https://github.com/1laggerman/breastCancer/assets/121728629/aec11edd-b1aa-440a-9fbc-fda7f04841c9)
         </pre>
       </td>
       <td>[[10 19 10 0]
